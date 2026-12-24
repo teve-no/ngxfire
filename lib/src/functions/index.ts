@@ -1,7 +1,6 @@
 export * from 'firebase/functions';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, Optional, makeEnvironmentProviders } from '@angular/core';
 import { Functions as IFunctions } from 'firebase/functions';
 import { FirebaseApp } from '@teve/ngxfire/app';

@@ -1,7 +1,6 @@
 export * from 'firebase/crashlytics';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, Optional, makeEnvironmentProviders } from '@angular/core';
 import { Crashlytics as ICrashlytics } from 'firebase/crashlytics';
 import { FirebaseApp } from '@teve/ngxfire/app';

@@ -1,7 +1,6 @@
 export * from 'firebase/messaging';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, makeEnvironmentProviders } from '@angular/core';
 import { Messaging as IMessaging } from 'firebase/messaging';
 import { FirebaseApp } from '@teve/ngxfire/app';

@@ -1,7 +1,6 @@
 export * from 'firebase/ai';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, Optional, makeEnvironmentProviders } from '@angular/core';
 import { AI as IAI } from 'firebase/ai';
 import { FirebaseApp } from '@teve/ngxfire/app';

@@ -1,7 +1,6 @@
 export * from 'firebase/app-check';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, makeEnvironmentProviders } from '@angular/core';
 import { AppCheck as IAppCheck } from 'firebase/app-check';
 import { FirebaseApp } from '@teve/ngxfire/app';

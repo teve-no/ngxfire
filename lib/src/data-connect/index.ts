@@ -1,7 +1,6 @@
 export * from 'firebase/data-connect';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, Optional, makeEnvironmentProviders } from '@angular/core';
 import { DataConnect as IDataConnect } from 'firebase/data-connect';
 import { FirebaseApp } from '@teve/ngxfire/app';

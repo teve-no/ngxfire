@@ -1,7 +1,6 @@
 export * from 'firebase/auth';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, Optional, makeEnvironmentProviders } from '@angular/core';
 import { Auth as IAuth } from 'firebase/auth';
 import { FirebaseApp } from '@teve/ngxfire/app';

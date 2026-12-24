@@ -1,7 +1,6 @@
 export * from 'firebase/remote-config';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, makeEnvironmentProviders } from '@angular/core';
 import { RemoteConfig as IRemoteConfig } from 'firebase/remote-config';
 import { FirebaseApp } from '@teve/ngxfire/app';

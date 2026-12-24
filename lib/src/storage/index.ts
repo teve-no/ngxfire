@@ -1,7 +1,6 @@
 export * from 'firebase/storage';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, Optional, makeEnvironmentProviders } from '@angular/core';
 import { FirebaseStorage as IStorage } from 'firebase/storage';
 import { FirebaseApp } from '@teve/ngxfire/app';

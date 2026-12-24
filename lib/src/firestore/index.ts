@@ -1,7 +1,6 @@
 export * from 'firebase/firestore';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, Optional, makeEnvironmentProviders } from '@angular/core';
 import { Observable } from 'rxjs';
 import {

@@ -1,7 +1,6 @@
 export * from 'firebase/performance';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, makeEnvironmentProviders } from '@angular/core';
 import { FirebasePerformance as IPerformance } from 'firebase/performance';
 import { FirebaseApp } from '@teve/ngxfire/app';

@@ -1,7 +1,6 @@
 export * from 'firebase/analytics';
 
 /* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */
-/* eslint-disable @nx/enforce-module-boundaries */
 import { Injectable, Injector, makeEnvironmentProviders } from '@angular/core';
 import { Analytics as IAnalytics } from 'firebase/analytics';
 import { FirebaseApp } from '@teve/ngxfire/app';
