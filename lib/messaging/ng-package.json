@@ -1,5 +1,0 @@
-{
-  "lib": {
-    "entryFile": "../src/messaging/index.ts"
-  }
-}

@@ -1,5 +1,0 @@
-{
-  "lib": {
-    "entryFile": "../../src/firestore/pipelines/index.ts"
-  }
-}

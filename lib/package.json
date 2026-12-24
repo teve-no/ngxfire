@@ -21,5 +21,24 @@
     "rxjs": "^7.8.1",
     "firebase": "^12.0.0 || ^13.0.0"
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./ai": "./src/ai/index.ts",
+    "./analytics": "./src/analytics/index.ts",
+    "./app": "./src/app/index.ts",
+    "./app-check": "./src/app-check/index.ts",
+    "./auth": "./src/auth/index.ts",
+    "./crashlytics": "./src/crashlytics/index.ts",
+    "./data-connect": "./src/data-connect/index.ts",
+    "./database": "./src/database/index.ts",
+    "./firestore": "./src/firestore/index.ts",
+    "./functions": "./src/functions/index.ts",
+    "./messaging": "./src/messaging/index.ts",
+    "./performance": "./src/performance/index.ts",
+    "./remote-config": "./src/remote-config/index.ts",
+    "./storage": "./src/storage/index.ts",
+    "./crashlytics/angular": "./src/crashlytics/angular/index.ts",
+    "./firestore/pipelines": "./src/firestore/pipelines/index.ts"
+  }
 }

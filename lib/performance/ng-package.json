@@ -1,5 +1,0 @@
-{
-  "lib": {
-    "entryFile": "../src/performance/index.ts"
-  }
-}

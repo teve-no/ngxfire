@@ -51,7 +51,6 @@
     "jsdom": "31.3.0",
     "jsonc-eslint-parser": "3.3.2",
     "less": "4.9.1",
-    "ng-packagr": "22.3.0",
     "nx": "24.2.1",
     "postcss": "8.5.35",
     "prettier": "3.10.3",
